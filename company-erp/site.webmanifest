@@ -1,0 +1,55 @@
+{
+  "name": "Company ERP — Gentelella v4",
+  "short_name": "Company ERP",
+  "description": "Offline corporate admin dashboard — self-hosted PHP, no external CDN.",
+  "icons": [
+    {
+      "src": "images/android-chrome-192x192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "images/android-chrome-512x512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "images/android-chrome-512x512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#1ABB9C",
+  "background_color": "#f5f7fb",
+  "display": "standalone",
+  "orientation": "any",
+  "scope": "./",
+  "start_url": "pages/index.php",
+  "id": "company-erp",
+  "lang": "en",
+  "categories": [
+    "productivity",
+    "business"
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "pages/index.php"
+    },
+    {
+      "name": "Inbox",
+      "url": "pages/inbox.php"
+    },
+    {
+      "name": "Calendar",
+      "url": "pages/calendar.php"
+    },
+    {
+      "name": "Settings",
+      "url": "pages/settings.php"
+    }
+  ]
+}

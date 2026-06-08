@@ -1,0 +1,370 @@
+{
+  "migratedAt": "2026-06-08T15:23:38.311Z",
+  "pageCount": 58,
+  "adminPages": 46,
+  "standalonePages": 12,
+  "pages": [
+    {
+      "from": "calendar.html",
+      "to": "calendar.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "chartjs.html",
+      "to": "chartjs.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "chat.html",
+      "to": "chat.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "coming_soon.html",
+      "to": "coming_soon.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "contacts.html",
+      "to": "contacts.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "e_commerce.html",
+      "to": "e_commerce.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "echarts.html",
+      "to": "echarts.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "faq.html",
+      "to": "faq.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "file_manager.html",
+      "to": "file_manager.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "fixed_footer.html",
+      "to": "fixed_footer.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "fixed_sidebar.html",
+      "to": "fixed_sidebar.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "forgot_password.html",
+      "to": "forgot_password.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "form.html",
+      "to": "form.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "form_advanced.html",
+      "to": "form_advanced.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "form_buttons.html",
+      "to": "form_buttons.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "form_upload.html",
+      "to": "form_upload.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "form_validation.html",
+      "to": "form_validation.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "form_wizards.html",
+      "to": "form_wizards.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "general_elements.html",
+      "to": "general_elements.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "icons.html",
+      "to": "icons.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "inbox.html",
+      "to": "inbox.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "index.html",
+      "to": "index.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "index2.html",
+      "to": "index2.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "index3.html",
+      "to": "index3.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "index4.html",
+      "to": "index4.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "invoice.html",
+      "to": "invoice.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "kanban.html",
+      "to": "kanban.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "landing.html",
+      "to": "landing.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "level2.html",
+      "to": "level2.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "lock_screen.html",
+      "to": "lock_screen.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "login.html",
+      "to": "login.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "maintenance.html",
+      "to": "maintenance.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "map.html",
+      "to": "map.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "media_gallery.html",
+      "to": "media_gallery.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "notifications.html",
+      "to": "notifications.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "offline.html",
+      "to": "offline.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "order_detail.html",
+      "to": "order_detail.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "orders.html",
+      "to": "orders.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "other_charts.html",
+      "to": "other_charts.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "page_403.html",
+      "to": "page_403.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "page_404.html",
+      "to": "page_404.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "page_500.html",
+      "to": "page_500.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "plain_page.html",
+      "to": "plain_page.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "playground.html",
+      "to": "playground.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "pricing_tables.html",
+      "to": "pricing_tables.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "product_detail.html",
+      "to": "product_detail.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "profile.html",
+      "to": "profile.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "project_detail.html",
+      "to": "project_detail.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "projects.html",
+      "to": "projects.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "register.html",
+      "to": "register.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "settings.html",
+      "to": "settings.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "tables.html",
+      "to": "tables.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "tables_dynamic.html",
+      "to": "tables_dynamic.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "theme.html",
+      "to": "theme.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "typography.html",
+      "to": "typography.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "user_management.html",
+      "to": "user_management.php",
+      "layout": "admin",
+      "showSidebar": true
+    },
+    {
+      "from": "verify_2fa.html",
+      "to": "verify_2fa.php",
+      "layout": "standalone",
+      "showSidebar": false
+    },
+    {
+      "from": "widgets.html",
+      "to": "widgets.php",
+      "layout": "admin",
+      "showSidebar": true
+    }
+  ],
+  "assets": {
+    "css": 4,
+    "js": 43,
+    "fonts": 6,
+    "images": 5
+  },
+  "includes": [
+    "header.php",
+    "sidebar.php",
+    "footer.php"
+  ],
+  "config": [
+    "database.php"
+  ]
+}

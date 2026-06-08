@@ -1,0 +1,113 @@
+{
+  "scannedAt": "2026-06-08T15:16:49.969Z",
+  "scanRoot": "dist",
+  "htmlFileCount": 59,
+  "remoteAssets": [
+    {
+      "remoteUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+      "localPath": "assets/css/google-fonts-inter-300-700.css",
+      "type": "css",
+      "referencedIn": [
+        "dist\\production\\calendar.html",
+        "dist\\production\\chartjs.html",
+        "dist\\production\\chat.html",
+        "dist\\production\\coming_soon.html",
+        "dist\\production\\contacts.html",
+        "dist\\production\\e_commerce.html",
+        "dist\\production\\echarts.html",
+        "dist\\production\\faq.html",
+        "dist\\production\\file_manager.html",
+        "dist\\production\\fixed_footer.html",
+        "dist\\production\\fixed_sidebar.html",
+        "dist\\production\\forgot_password.html",
+        "dist\\production\\form.html",
+        "dist\\production\\form_advanced.html",
+        "dist\\production\\form_buttons.html",
+        "dist\\production\\form_upload.html",
+        "dist\\production\\form_validation.html",
+        "dist\\production\\form_wizards.html",
+        "dist\\production\\general_elements.html",
+        "dist\\production\\icons.html",
+        "dist\\production\\inbox.html",
+        "dist\\production\\index.html",
+        "dist\\production\\index2.html",
+        "dist\\production\\index3.html",
+        "dist\\production\\index4.html",
+        "dist\\production\\invoice.html",
+        "dist\\production\\kanban.html",
+        "dist\\production\\level2.html",
+        "dist\\production\\lock_screen.html",
+        "dist\\production\\login.html",
+        "dist\\production\\maintenance.html",
+        "dist\\production\\map.html",
+        "dist\\production\\media_gallery.html",
+        "dist\\production\\notifications.html",
+        "dist\\production\\offline.html",
+        "dist\\production\\order_detail.html",
+        "dist\\production\\orders.html",
+        "dist\\production\\other_charts.html",
+        "dist\\production\\page_403.html",
+        "dist\\production\\page_404.html",
+        "dist\\production\\page_500.html",
+        "dist\\production\\plain_page.html",
+        "dist\\production\\playground.html",
+        "dist\\production\\pricing_tables.html",
+        "dist\\production\\product_detail.html",
+        "dist\\production\\profile.html",
+        "dist\\production\\project_detail.html",
+        "dist\\production\\projects.html",
+        "dist\\production\\register.html",
+        "dist\\production\\settings.html",
+        "dist\\production\\tables.html",
+        "dist\\production\\tables_dynamic.html",
+        "dist\\production\\theme.html",
+        "dist\\production\\typography.html",
+        "dist\\production\\user_management.html",
+        "dist\\production\\verify_2fa.html",
+        "dist\\production\\widgets.html"
+      ]
+    },
+    {
+      "remoteUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+      "localPath": "assets/css/google-fonts-inter-300-800.css",
+      "type": "css",
+      "referencedIn": [
+        "dist\\production\\landing.html"
+      ]
+    },
+    {
+      "remoteUrl": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
+      "localPath": "assets/css/leaflet.css",
+      "type": "css",
+      "referencedIn": [
+        "dist\\production\\map.html"
+      ]
+    }
+  ],
+  "subResources": [
+    {
+      "remoteUrl": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "localPath": "assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf"
+    },
+    {
+      "remoteUrl": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "localPath": "assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf"
+    },
+    {
+      "remoteUrl": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "localPath": "assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf"
+    },
+    {
+      "remoteUrl": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "localPath": "assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf"
+    },
+    {
+      "remoteUrl": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "localPath": "assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf"
+    },
+    {
+      "remoteUrl": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf",
+      "localPath": "assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf"
+    }
+  ]
+}

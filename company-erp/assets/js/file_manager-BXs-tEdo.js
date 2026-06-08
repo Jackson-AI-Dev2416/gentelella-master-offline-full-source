@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./file-manager-DGUQaMum.js","./main-v4-B6yNB2D_.js","./toast-B4i_AtY-.js","./rolldown-runtime-C3q591Jg.js","assets/main-v4-DDS6x4g-.css"])))=>i.map(i=>d[i]);
+import{t as i}from"./main-v4-B6yNB2D_.js";i(async()=>{const{initFileManager:i}=await import("./file-manager-DGUQaMum.js");return{initFileManager:i}},__vite__mapDeps([0,1,2,3,4])).then(({initFileManager:i})=>i());
